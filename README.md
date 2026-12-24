@@ -2,6 +2,9 @@
 
 **MineDock** is a lightweight, local Minecraft server manager with built-in **playit.gg** integration—allowing you to host and manage your own Minecraft servers right from your computer without needing to configure port forwarding.
 
+<img width="1919" height="1036" alt="img1" src="https://github.com/user-attachments/assets/c5c82079-a7f5-4e19-a040-754cb437aa06" />
+
+
 ---
 
 ## ✨ Features
