@@ -1,14 +1,18 @@
-Copyright (c) 2026 milanvagyokk. All rights reserved.
+MineDock End User License Agreement (EULA)
+Copyright (c) 2026 Milanvagyokk. All rights reserved.
 
-PERMISSIONS:
-You are granted a free, non-exclusive, non-transferable license to download, install, and use this software/code strictly for personal, educational, or non-commercial purposes.
+1. GRANT OF LICENSE:
+You are granted a free, non-exclusive, non-transferable license to download, install, and use MineDock ("the Software") strictly for personal, educational, or non-commercial purposes, including hosting local Minecraft servers for yourself and your friends.
 
-RESTRICTIONS:
+2. RESTRICTIONS:
 You are strictly prohibited from:
-1. Modifying, adapting, translating, reverse engineering, or creating derivative works based on this code.
-2. Selling, renting, leasing, sublicensing, or distributing this software/code (in whole or in part) for any commercial purpose or financial gain.
-3. Redistributing the source code or compiled binaries on third-party websites or repositories without explicit prior written permission from the copyright holder.
-4. Removing or altering any copyright notices, branding, or credits within the code or software.
+a) Modifying, adapting, translating, decompiling, reverse engineering, or creating derivative works based on MineDock's source code or compiled binaries.
+b) Selling, renting, leasing, sublicensing, or distributing MineDock (in whole or in part) for any commercial purpose or financial gain, including bundling it into paid hosting services or paid modpacks.
+c) Redistributing the source code or executable files on third-party websites, launchers, or repositories without explicit prior written permission from the copyright holder.
+d) Removing, obscuring, or altering any copyright notices, branding, credits, or third-party integrations (such as playit.gg) within the Software.
 
-DISCLAIMER:
-THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+3. THIRD-PARTY SERVICES & DISCLAIMERS:
+MineDock integrates with third-party tools and services (including Minecraft server software and playit.gg). Use of those services is subject to their respective Terms of Service and EULAs (such as the Minecraft EULA and playit.gg Terms of Service). MineDock is an independent project and is not affiliated with, endorsed, or sponsored by Mojang Studios, Microsoft, or playit.gg.
+
+4. DISCLAIMER OF WARRANTY:
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
